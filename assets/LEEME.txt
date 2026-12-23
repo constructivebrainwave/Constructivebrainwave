@@ -1,0 +1,1 @@
+Nombres esperados: logo.png, hero.mp4 (menos de 25 MB), meditations.jpg, cover-brown.jpg, cover-alpha.jpg, imagen-ancha.jpg
