@@ -22,5 +22,5 @@ article ul{padding-left:20px;margin-bottom:24px}.featured{border-color:#a99cff}.
 body { font-family: 'Cormorant Garamond', sans-serif; }
 h1, h2, h3, .brand { font-family: 'Plus Jakarta Sans', serif; }
 /* ===== FONT SIZE ===== */
-body { font-size-adjust: 0.53; }             /* normal text, menu, buttons */
+body { font-size-adjust: 0.8; }             /* normal text, menu, buttons */
 h1, h2, h3, .brand { font-size-adjust: 0.5; } /* titles and logo name */
